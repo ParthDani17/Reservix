@@ -1,0 +1,16 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.status-card {
+  padding: 24px 40px;
+  margin-top: 24px;
+  background-color: white;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+}
